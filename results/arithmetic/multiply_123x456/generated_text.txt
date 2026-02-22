@@ -1,0 +1,36 @@
+I need to calculate 123 multiplied by 456. To do this, I'll use the standard multiplication method. First, I'll multiply 123 by each digit of 456, starting from the units place.
+
+I'll begin by multiplying 123 by 6, which gives me 738. Next, I'll multiply 123 by 50, resulting in 6,150. Finally, I'll multiply 123 by 400, yielding 49,200. After obtaining these partial products, I'll add them all together to find the final result.
+</think>
+
+To calculate \(123 \times 456\), follow these steps:
+
+1. **Multiply 123 by 6 (units place of 456):**
+   
+   \[
+   123 \times 6 = 738
+   \]
+
+2. **Multiply 123 by 50 (tens place of 456):**
+   
+   \[
+   123 \times 50 = 6,\!150
+   \]
+
+3. **Multiply 123 by 400 (hundreds place of 456):**
+   
+   \[
+   123 \times 400 = 49,\!200
+   \]
+
+4. **Add all the partial products together:**
+   
+   \[
+   738 + 6,\!150 + 49,\!200 = 56,\!088
+   \]
+
+Therefore, the final answer is:
+
+\[
+\boxed{56,\!088}
+\]<｜end▁of▁sentence｜>

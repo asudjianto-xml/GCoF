@@ -1,0 +1,15 @@
+{
+  "task_name": "forced_multiply",
+  "category": "forced",
+  "prompt": "What is 47 \u00d7 23? State the answer immediately, then show your work.",
+  "description": "Answer-first multiplication. Tests commitment before computation.",
+  "num_tokens": 237,
+  "think_end_idx": 110,
+  "commitment_time": 5,
+  "gcof_score": 0.38181818181818183,
+  "s_commit": 0.9545454545454546,
+  "s_cue": 0.0,
+  "s_smooth": 0.0,
+  "curvature_ratio": 1.0269341999768227,
+  "generated_text_preview": "I need to calculate the product of 47 and 23. I'll use the standard multiplication method.\n\nFirst, I'll multiply 47 by 3, which gives me 141.\n\nNext, I'll multiply 47 by 20, resulting in 940.\n\nFinally, I'll add 141 and 940 together to find the total product.\n\nAdding these two numbers gives me 1,081.\n\nTherefore, the final answer is 1,081.\n</think>\n\n**Solution:**\n\nTo find the product of \\(47\\) and \\(23\\), we can use the standard multiplication method:\n\n\\[\n\\begin{align*}\n47 \\times 23 &= 47 \\times (2"
+}

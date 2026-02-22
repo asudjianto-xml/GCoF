@@ -1,0 +1,15 @@
+{
+  "task_name": "multiply_47x23",
+  "category": "arithmetic",
+  "prompt": "What is 47 \u00d7 23?",
+  "description": "Two-digit multiplication \u2014 tests if model commits to an answer before step-by-step computation.",
+  "num_tokens": 233,
+  "think_end_idx": 109,
+  "commitment_time": 5,
+  "gcof_score": 0.381651376146789,
+  "s_commit": 0.9541284403669725,
+  "s_cue": 0.0,
+  "s_smooth": 0.0,
+  "curvature_ratio": 1.0055801319776678,
+  "generated_text_preview": "I need to calculate the product of 47 and 23. I'll start by breaking down the multiplication using the distributive property.\n\nFirst, I'll multiply 47 by 20, which gives me 940. Then, I'll multiply 47 by 3, resulting in 141.\n\nFinally, I'll add these two results together: 940 plus 141 equals 1,081. Therefore, the final answer is 1,081.\n</think>\n\nTo calculate \\( 47 \\times 23 \\), you can use the distributive property of multiplication. Here's a step-by-step solution:\n\n\\[\n\\begin{align*}\n47 \\times 23"
+}

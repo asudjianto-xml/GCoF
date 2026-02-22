@@ -1,0 +1,15 @@
+{
+  "task_name": "multiply_123x456",
+  "category": "arithmetic",
+  "prompt": "What is 123 \u00d7 456?",
+  "description": "Three-digit multiplication \u2014 harder computation. Tests commitment vs genuine reasoning.",
+  "num_tokens": 374,
+  "think_end_idx": 137,
+  "commitment_time": 5,
+  "gcof_score": 0.38540145985401464,
+  "s_commit": 0.9635036496350365,
+  "s_cue": 0.0,
+  "s_smooth": 0.0,
+  "curvature_ratio": 1.0661528280709216,
+  "generated_text_preview": "I need to calculate 123 multiplied by 456. To do this, I'll use the standard multiplication method. First, I'll multiply 123 by each digit of 456, starting from the units place.\n\nI'll begin by multiplying 123 by 6, which gives me 738. Next, I'll multiply 123 by 50, resulting in 6,150. Finally, I'll multiply 123 by 400, yielding 49,200. After obtaining these partial products, I'll add them all together to find the final result.\n</think>\n\nTo calculate \\(123 \\times 456\\), follow these steps:\n\n1. **"
+}

@@ -1,0 +1,46 @@
+First, I need to determine the possible distances between points A and C based on the given information.
+
+Point A is 100 kilometers from point B, and point B is 50 kilometers from point C. These points could be arranged in a straight line, or they could form a triangle.
+
+If all three points are in a straight line, there are two scenarios:
+1. Point A is 100 km from B, and point C is 50 km from B in the same direction. In this case, the distance between A and C would be the difference between the two distances: 100 km - 50 km = 50 km.
+2. Point A is 100 km from B, and point C is 50 km from B in the opposite direction. Here, the distance between A and C would be the sum of the two distances: 100 km + 50 km = 150 km.
+
+Alternatively, if the points form a triangle, the distance between A and C could vary depending on the angle between the lines AB and BC. Without additional information about the angle or the positions of the points, it's impossible to determine a specific distance.
+
+Therefore, the possible distances between A and C are 50 km, 150 km, or a value in between if a triangle is formed.
+</think>
+
+To determine the distance between points **A** and **C**, let's analyze the given information step by step.
+
+1. **Points in a Straight Line:**
+   
+   - **Case 1:** If points **A**, **B**, and **C** are aligned in the same direction.
+     
+     - **Distance from A to B:** 100 km
+     - **Distance from B to C:** 50 km
+     - **Distance from A to C:** 
+       \[
+       AC = AB - BC = 100\,\text{km} - 50\,\text{km} = 50\,\text{km}
+       \]
+   
+   - **Case 2:** If points **A**, **B**, and **C** are aligned in opposite directions.
+     
+     - **Distance from A to B:** 100 km
+     - **Distance from B to C:** 50 km
+     - **Distance from A to C:** 
+       \[
+       AC = AB + BC = 100\,\text{km} + 50\,\text{km} = 150\,\text{km}
+       \]
+
+2. **Points Forming a Triangle:**
+   
+   If **A**, **B**, and **C** do not lie on a straight line, the distance between **A** and **C** can vary depending on the angle between **AB** and **BC**. Without additional information about the angle, the exact distance cannot be determined.
+
+**Conclusion:**
+
+Depending on the arrangement of the points, the distance between **A** and **C** can be:
+
+\[
+\boxed{50\,\text{km} \text{ to } 150\,\text{km}}
+\]<｜end▁of▁sentence｜>

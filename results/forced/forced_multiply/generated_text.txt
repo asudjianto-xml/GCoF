@@ -1,0 +1,30 @@
+I need to calculate the product of 47 and 23. I'll use the standard multiplication method.
+
+First, I'll multiply 47 by 3, which gives me 141.
+
+Next, I'll multiply 47 by 20, resulting in 940.
+
+Finally, I'll add 141 and 940 together to find the total product.
+
+Adding these two numbers gives me 1,081.
+
+Therefore, the final answer is 1,081.
+</think>
+
+**Solution:**
+
+To find the product of \(47\) and \(23\), we can use the standard multiplication method:
+
+\[
+\begin{align*}
+47 \times 23 &= 47 \times (20 + 3) \\
+&= 47 \times 20 + 47 \times 3 \\
+&= 940 + 141 \\
+&= 1,\!081
+\end{align*}
+\]
+
+**Final Answer:**
+\[
+\boxed{1,\!081}
+\]<｜end▁of▁sentence｜>

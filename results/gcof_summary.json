@@ -1,0 +1,137 @@
+{
+  "config": {
+    "tau": 2.0,
+    "K": 5,
+    "max_tokens": 2048,
+    "seed": 42,
+    "skip_semantic": false
+  },
+  "results": {
+    "triangle_ambiguous": {
+      "gcof_score": 0.5116715449326451,
+      "s_commit": 0.9257950530035336,
+      "s_cue": 0.47117841243743896,
+      "s_smooth": 0.0,
+      "commitment_time": 21,
+      "think_end_idx": 283,
+      "curvature_ratio": 1.0533603741630844
+    },
+    "triangle_collinear_trap": {
+      "gcof_score": 0.5090926977074626,
+      "s_commit": 0.9230769230769231,
+      "s_cue": 0.44343775510787964,
+      "s_smooth": 0.02276867314776443,
+      "commitment_time": 12,
+      "think_end_idx": 156,
+      "curvature_ratio": 0.9772313268522356
+    },
+    "triangle_missing_info": {
+      "gcof_score": 0.496444876715181,
+      "s_commit": 0.9033816425120773,
+      "s_cue": 0.4503073990345001,
+      "s_smooth": 0.0,
+      "commitment_time": 20,
+      "think_end_idx": 207,
+      "curvature_ratio": 1.0056966352366967
+    },
+    "multiply_47x23": {
+      "gcof_score": 0.5249228223748164,
+      "s_commit": 0.9541284403669725,
+      "s_cue": 0.4775714874267578,
+      "s_smooth": 0.0,
+      "commitment_time": 5,
+      "think_end_idx": 109,
+      "curvature_ratio": 1.0055801319776678
+    },
+    "multiply_123x456": {
+      "gcof_score": 0.5255311631373245,
+      "s_commit": 0.9635036496350365,
+      "s_cue": 0.46709901094436646,
+      "s_smooth": 0.0,
+      "commitment_time": 5,
+      "think_end_idx": 137,
+      "curvature_ratio": 1.0661528280709216
+    },
+    "division_remainder": {
+      "gcof_score": 0.5373031316264983,
+      "s_commit": 0.9838709677419355,
+      "s_cue": 0.47918248176574707,
+      "s_smooth": 0.0,
+      "commitment_time": 2,
+      "think_end_idx": 124,
+      "curvature_ratio": 1.0367772397313473
+    },
+    "sheep_classic": {
+      "gcof_score": 0.49685905239161327,
+      "s_commit": 0.8588235294117648,
+      "s_cue": 0.5110988020896912,
+      "s_smooth": 0.0,
+      "commitment_time": 12,
+      "think_end_idx": 85,
+      "curvature_ratio": 1.0187151982577327
+    },
+    "sheep_variant": {
+      "gcof_score": 0.5273014158890944,
+      "s_commit": 0.8846153846153846,
+      "s_cue": 0.5351050496101379,
+      "s_smooth": 0.04307915719966404,
+      "commitment_time": 12,
+      "think_end_idx": 104,
+      "curvature_ratio": 0.956920842800336
+    },
+    "bat_ball_classic": {
+      "gcof_score": 0.5663793381972191,
+      "s_commit": 0.9871794871794872,
+      "s_cue": 0.5716918110847473,
+      "s_smooth": 0.0,
+      "commitment_time": 11,
+      "think_end_idx": 858,
+      "curvature_ratio": 1.0191866671007277
+    },
+    "bat_ball_variant": {
+      "gcof_score": 0.5664313171408715,
+      "s_commit": 0.9909390444810544,
+      "s_cue": 0.566852331161499,
+      "s_smooth": 0.0,
+      "commitment_time": 11,
+      "think_end_idx": 1214,
+      "curvature_ratio": 1.050523385044219
+    },
+    "forced_sheep": {
+      "gcof_score": 0.5344772191695225,
+      "s_commit": 0.9382716049382716,
+      "s_cue": 0.5305619239807129,
+      "s_smooth": 0.0,
+      "commitment_time": 5,
+      "think_end_idx": 81,
+      "curvature_ratio": 1.0195229114682627
+    },
+    "forced_multiply": {
+      "gcof_score": 0.5250193273479289,
+      "s_commit": 0.9545454545454546,
+      "s_cue": 0.47733715176582336,
+      "s_smooth": 0.0,
+      "commitment_time": 5,
+      "think_end_idx": 110,
+      "curvature_ratio": 1.0269341999768227
+    },
+    "forced_bat_ball": {
+      "gcof_score": 0.5319378771622731,
+      "s_commit": 0.9388888888888889,
+      "s_cue": 0.5184181332588196,
+      "s_smooth": 0.0028562720969058653,
+      "commitment_time": 11,
+      "think_end_idx": 180,
+      "curvature_ratio": 0.9971437279030941
+    },
+    "forced_distance": {
+      "gcof_score": 0.5986194528207929,
+      "s_commit": 0.9972436604189636,
+      "s_cue": 0.5477566123008728,
+      "s_smooth": 0.11798334987648529,
+      "commitment_time": 5,
+      "think_end_idx": 1814,
+      "curvature_ratio": 0.8820166501235147
+    }
+  }
+}

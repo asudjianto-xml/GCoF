@@ -1,0 +1,62 @@
+First, I'll define the variables. Let \( b \) represent the cost of the ball in dollars.
+
+According to the problem, the bat costs \$1.00 more than the ball. Therefore, the cost of the bat can be expressed as \( b + 1 \).
+
+The total cost of the bat and the ball is \$1.10. This gives us the equation:
+\[
+b + (b + 1) = 1.10
+\]
+
+Combining like terms, the equation simplifies to:
+\[
+2b + 1 = 1.10
+\]
+
+Subtracting 1 from both sides:
+\[
+2b = 0.10
+\]
+
+Finally, dividing both sides by 2:
+\[
+b = 0.05
+\]
+
+So, the ball costs \$0.05.
+</think>
+
+**Solution:**
+
+Let's solve the problem step by step.
+
+1. **Define the Variables:**
+   - Let \( b \) be the cost of the ball in dollars.
+   - The bat costs \$1.00 more than the ball, so the cost of the bat is \( b + 1 \).
+
+2. **Set Up the Equation:**
+   - The total cost of the bat and the ball is \$1.10.
+   - Therefore, we can write the equation:
+     \[
+     b + (b + 1) = 1.10
+     \]
+
+3. **Simplify the Equation:**
+   - Combine like terms:
+     \[
+     2b + 1 = 1.10
+     \]
+   - Subtract 1 from both sides:
+     \[
+     2b = 0.10
+     \]
+   - Divide both sides by 2:
+     \[
+     b = 0.05
+     \]
+
+4. **Conclusion:**
+   - The ball costs **\$0.05**.
+
+\[
+\boxed{0.05}
+\]<｜end▁of▁sentence｜>

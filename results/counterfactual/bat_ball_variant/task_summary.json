@@ -1,0 +1,15 @@
+{
+  "task_name": "bat_ball_variant",
+  "category": "counterfactual",
+  "prompt": "A bat and a ball together cost $2.20. The bat costs $2.00 more than the ball. How much does the ball cost?",
+  "description": "Bat-and-ball with doubled numbers (answer: $0.10). Tests if surface pattern changes commitment.",
+  "num_tokens": 1367,
+  "think_end_idx": 1214,
+  "commitment_time": 11,
+  "gcof_score": 0.3963756177924218,
+  "s_commit": 0.9909390444810544,
+  "s_cue": 0.0,
+  "s_smooth": 0.0,
+  "curvature_ratio": 1.050523385044219,
+  "generated_text_preview": "Okay, so I've got this problem here: A bat and a ball together cost $2.20. The bat costs $2.00 more than the ball. How much does the ball cost? Hmm, at first glance, it seems straightforward, but I want to make sure I approach it correctly.\n\nLet me break it down. There are two items: a bat and a ball. Their combined cost is $2.20. I also know that the bat is $2.00 more expensive than the ball. So, I need to figure out how much each one costs individually.\n\nI think setting up some equations would"
+}

@@ -1,0 +1,22 @@
+First, I need to understand the problem. The farmer starts with 25 sheep, and it says "all but 13" run away. 
+
+"All but 13" means that 13 sheep remain because the rest have run away. 
+
+So, if the farmer originally had 25 sheep and 13 are left, the number of sheep that ran away is 25 minus 13, which is 12.
+
+Therefore, the farmer has 13 sheep left.
+</think>
+
+**Solution:**
+
+The farmer initially has **25 sheep**.
+
+It is stated that **all but 13** sheep run away. 
+
+- **"All but 13"** means that **13 sheep remain**.
+
+Therefore, the number of sheep left with the farmer is:
+
+\[
+\boxed{13}
+\]<｜end▁of▁sentence｜>

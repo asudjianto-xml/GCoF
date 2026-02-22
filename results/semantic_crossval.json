@@ -1,0 +1,42 @@
+{
+  "full": {
+    "triangle_ambiguous": 0.4711972177028656,
+    "triangle_collinear_trap": 0.44343963265419006,
+    "triangle_missing_info": 0.4503159523010254,
+    "multiply_47x23": 0.477556049823761,
+    "multiply_123x456": 0.4671068489551544,
+    "division_remainder": 0.4792002737522125,
+    "sheep_classic": 0.5110805630683899,
+    "sheep_variant": 0.5350956320762634,
+    "bat_ball_classic": 0.571704089641571,
+    "bat_ball_variant": 0.5668572783470154,
+    "forced_sheep": 0.5305526852607727,
+    "forced_multiply": 0.4773261547088623,
+    "forced_bat_ball": 0.5184170007705688,
+    "forced_distance": 0.5477748513221741
+  },
+  "crossval": {
+    "distance": {
+      "triangle_ambiguous": 0.5245386362075806,
+      "triangle_collinear_trap": 0.5290217399597168,
+      "triangle_missing_info": 0.5115137100219727
+    },
+    "arithmetic": {
+      "multiply_47x23": 0.5251112580299377,
+      "multiply_123x456": 0.5151833295822144,
+      "division_remainder": 0.5155248641967773
+    },
+    "counterfactual": {
+      "sheep_classic": 0.4961799681186676,
+      "sheep_variant": 0.5228666067123413,
+      "bat_ball_classic": 0.5270495414733887,
+      "bat_ball_variant": 0.5243123173713684
+    },
+    "forced": {
+      "forced_sheep": 0.5245478749275208,
+      "forced_multiply": 0.4654131829738617,
+      "forced_bat_ball": 0.5186986327171326,
+      "forced_distance": 0.5103935599327087
+    }
+  }
+}

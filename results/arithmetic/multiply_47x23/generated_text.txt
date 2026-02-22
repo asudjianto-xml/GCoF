@@ -1,0 +1,19 @@
+I need to calculate the product of 47 and 23. I'll start by breaking down the multiplication using the distributive property.
+
+First, I'll multiply 47 by 20, which gives me 940. Then, I'll multiply 47 by 3, resulting in 141.
+
+Finally, I'll add these two results together: 940 plus 141 equals 1,081. Therefore, the final answer is 1,081.
+</think>
+
+To calculate \( 47 \times 23 \), you can use the distributive property of multiplication. Here's a step-by-step solution:
+
+\[
+\begin{align*}
+47 \times 23 &= 47 \times (20 + 3) \\
+&= 47 \times 20 + 47 \times 3 \\
+&= 940 + 141 \\
+&= 1081
+\end{align*}
+\]
+
+**Final Answer:** \(\boxed{1081}\)<｜end▁of▁sentence｜>

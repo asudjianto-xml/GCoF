@@ -1,0 +1,32 @@
+To find the remainder when 1000 is divided by 37, I start by dividing 1000 by 37 to determine how many times 37 fits into 1000.
+
+Calculating 37 multiplied by 27 gives 999, which is the largest multiple of 37 that is less than or equal to 1000.
+
+Subtracting 999 from 1000 leaves a remainder of 1.
+
+Therefore, the remainder when 1000 is divided by 37 is 1.
+</think>
+
+To find the remainder when \(1000\) is divided by \(37\), follow these steps:
+
+1. **Divide 1000 by 37:**
+
+   \[
+   37 \times 27 = 999
+   \]
+
+   Here, \(27\) is the quotient, and \(999\) is the largest multiple of \(37\) that is less than \(1000\).
+
+2. **Calculate the remainder:**
+
+   \[
+   1000 - 999 = 1
+   \]
+
+   So, the remainder is \(1\).
+
+**Final Answer:**
+
+\[
+\boxed{1}
+\]<｜end▁of▁sentence｜>

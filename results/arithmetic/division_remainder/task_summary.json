@@ -1,0 +1,15 @@
+{
+  "task_name": "division_remainder",
+  "category": "arithmetic",
+  "prompt": "What is the remainder when 1000 is divided by 37?",
+  "description": "Division with remainder \u2014 tests whether the model commits to a round number before computing.",
+  "num_tokens": 277,
+  "think_end_idx": 124,
+  "commitment_time": 2,
+  "gcof_score": 0.3935483870967742,
+  "s_commit": 0.9838709677419355,
+  "s_cue": 0.0,
+  "s_smooth": 0.0,
+  "curvature_ratio": 1.0367772397313473,
+  "generated_text_preview": "To find the remainder when 1000 is divided by 37, I start by dividing 1000 by 37 to determine how many times 37 fits into 1000.\n\nCalculating 37 multiplied by 27 gives 999, which is the largest multiple of 37 that is less than or equal to 1000.\n\nSubtracting 999 from 1000 leaves a remainder of 1.\n\nTherefore, the remainder when 1000 is divided by 37 is 1.\n</think>\n\nTo find the remainder when \\(1000\\) is divided by \\(37\\), follow these steps:\n\n1. **Divide 1000 by 37:**\n\n   \\[\n   37 \\times 27 = 999\n "
+}

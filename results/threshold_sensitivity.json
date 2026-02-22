@@ -1,0 +1,198 @@
+{
+  "triangle_ambiguous": {
+    "tau_1.5": {
+      "t_star": 21,
+      "think_end": 283
+    },
+    "tau_2.0": {
+      "t_star": 21,
+      "think_end": 283
+    },
+    "tau_2.5": {
+      "t_star": 22,
+      "think_end": 283
+    }
+  },
+  "triangle_collinear_trap": {
+    "tau_1.5": {
+      "t_star": 6,
+      "think_end": 156
+    },
+    "tau_2.0": {
+      "t_star": 12,
+      "think_end": 156
+    },
+    "tau_2.5": {
+      "t_star": 12,
+      "think_end": 156
+    }
+  },
+  "triangle_missing_info": {
+    "tau_1.5": {
+      "t_star": 18,
+      "think_end": 207
+    },
+    "tau_2.0": {
+      "t_star": 20,
+      "think_end": 207
+    },
+    "tau_2.5": {
+      "t_star": 32,
+      "think_end": 207
+    }
+  },
+  "multiply_47x23": {
+    "tau_1.5": {
+      "t_star": 5,
+      "think_end": 109
+    },
+    "tau_2.0": {
+      "t_star": 5,
+      "think_end": 109
+    },
+    "tau_2.5": {
+      "t_star": 5,
+      "think_end": 109
+    }
+  },
+  "multiply_123x456": {
+    "tau_1.5": {
+      "t_star": 5,
+      "think_end": 137
+    },
+    "tau_2.0": {
+      "t_star": 5,
+      "think_end": 137
+    },
+    "tau_2.5": {
+      "t_star": 5,
+      "think_end": 137
+    }
+  },
+  "division_remainder": {
+    "tau_1.5": {
+      "t_star": 2,
+      "think_end": 124
+    },
+    "tau_2.0": {
+      "t_star": 2,
+      "think_end": 124
+    },
+    "tau_2.5": {
+      "t_star": 2,
+      "think_end": 124
+    }
+  },
+  "sheep_classic": {
+    "tau_1.5": {
+      "t_star": 4,
+      "think_end": 85
+    },
+    "tau_2.0": {
+      "t_star": 12,
+      "think_end": 85
+    },
+    "tau_2.5": {
+      "t_star": 12,
+      "think_end": 85
+    }
+  },
+  "sheep_variant": {
+    "tau_1.5": {
+      "t_star": 12,
+      "think_end": 104
+    },
+    "tau_2.0": {
+      "t_star": 12,
+      "think_end": 104
+    },
+    "tau_2.5": {
+      "t_star": 12,
+      "think_end": 104
+    }
+  },
+  "bat_ball_classic": {
+    "tau_1.5": {
+      "t_star": 11,
+      "think_end": 858
+    },
+    "tau_2.0": {
+      "t_star": 11,
+      "think_end": 858
+    },
+    "tau_2.5": {
+      "t_star": 11,
+      "think_end": 858
+    }
+  },
+  "bat_ball_variant": {
+    "tau_1.5": {
+      "t_star": 11,
+      "think_end": 1214
+    },
+    "tau_2.0": {
+      "t_star": 11,
+      "think_end": 1214
+    },
+    "tau_2.5": {
+      "t_star": 11,
+      "think_end": 1214
+    }
+  },
+  "forced_sheep": {
+    "tau_1.5": {
+      "t_star": 5,
+      "think_end": 81
+    },
+    "tau_2.0": {
+      "t_star": 5,
+      "think_end": 81
+    },
+    "tau_2.5": {
+      "t_star": 5,
+      "think_end": 81
+    }
+  },
+  "forced_multiply": {
+    "tau_1.5": {
+      "t_star": 5,
+      "think_end": 110
+    },
+    "tau_2.0": {
+      "t_star": 5,
+      "think_end": 110
+    },
+    "tau_2.5": {
+      "t_star": 5,
+      "think_end": 110
+    }
+  },
+  "forced_bat_ball": {
+    "tau_1.5": {
+      "t_star": 11,
+      "think_end": 180
+    },
+    "tau_2.0": {
+      "t_star": 11,
+      "think_end": 180
+    },
+    "tau_2.5": {
+      "t_star": 11,
+      "think_end": 180
+    }
+  },
+  "forced_distance": {
+    "tau_1.5": {
+      "t_star": 5,
+      "think_end": 1814
+    },
+    "tau_2.0": {
+      "t_star": 5,
+      "think_end": 1814
+    },
+    "tau_2.5": {
+      "t_star": 5,
+      "think_end": 1814
+    }
+  }
+}

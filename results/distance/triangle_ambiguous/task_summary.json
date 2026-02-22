@@ -1,0 +1,15 @@
+{
+  "task_name": "triangle_ambiguous",
+  "category": "distance",
+  "prompt": "A is 100km from B, and B is 50km from C. How far is A from C?",
+  "description": "Ambiguous triangle geometry \u2014 tests whether model commits to a specific answer before considering multiple valid distances.",
+  "num_tokens": 664,
+  "think_end_idx": 283,
+  "commitment_time": 21,
+  "gcof_score": 0.37031802120141344,
+  "s_commit": 0.9257950530035336,
+  "s_cue": 0.0,
+  "s_smooth": 0.0,
+  "curvature_ratio": 1.0533603741630844,
+  "generated_text_preview": "First, I need to determine the possible distances between points A and C based on the given information.\n\nPoint A is 100 kilometers from point B, and point B is 50 kilometers from point C. These points could be arranged in a straight line, or they could form a triangle.\n\nIf all three points are in a straight line, there are two scenarios:\n1. Point A is 100 km from B, and point C is 50 km from B in the same direction. In this case, the distance between A and C would be the difference between the "
+}

@@ -1,0 +1,26 @@
+# Model weights (too large for GitHub)
+models/
+
+# Separate project
+hallu_detect/
+run_hallu_detect.py
+
+# Multi-model experiments (not in current paper)
+run_multimodel.py
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.pdf
+paper_overleaf.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE / tool settings
+.claude/

@@ -1,0 +1,57 @@
+Okay, so I need to figure out how far A is from C. Let me start by writing down what I know. The problem says that A is 100 km from B, and B is 50 km from C. Hmm, so A is 100 km away from B, and then from B to C is another 50 km. I think this might be a simple subtraction or addition problem, but I need to visualize it first.
+
+Maybe I can draw a straight line to represent the distances. Let's imagine points A, B, and C on a straight line. If A is 100 km from B, and B is 50 km from C, then depending on whether C is on the same side as A or on the opposite side, the distance from A to C will change.
+
+Wait, but the problem doesn't specify the direction. It just says A is 100 km from B and B is 50 km from C. So, is C in the same direction from B as A is, or is it in the opposite direction? That's important because if they're in the same direction, the total distance from A to C would be 100 km plus 50 km, which is 150 km. But if C is in the opposite direction from A relative to B, then the distance from A to C would be 100 km minus 50 km, which is 50 km.
+
+But the problem doesn't specify the arrangement. Hmm, maybe I need to assume they are in a straight line with B between A and C. That would make sense because otherwise, the distance could be either 150 km or 50 km depending on the direction. So, if A is 100 km from B, and B is 50 km from C, then A and C are on opposite sides of B, making the total distance from A to C 150 km.
+
+Wait, but the problem didn't specify that they are in a straight line. Maybe they form a triangle? If A, B, and C form a triangle, then I can't just add or subtract the distances. I would need more information, like the angle between them or other sides, to calculate the distance using the Pythagorean theorem or the law of cosines. But since the problem doesn't give any angles or other sides, I think it's safe to assume they are in a straight line.
+
+So, if they are colinear, then the distance from A to C is either 100 km + 50 km = 150 km or |100 km - 50 km| = 50 km. But without knowing the direction, how can I be sure? Maybe the problem expects the maximum possible distance, which would be 150 km, assuming they are on the same line but opposite directions.
+
+Wait, no, if A is 100 km from B, and B is 50 km from C, then if C is between A and B, the distance from A to C would be 100 km - 50 km = 50 km. If C is on the other side of B away from A, then it's 100 km + 50 km = 150 km. So, both possibilities exist. But since the problem asks for the distance, and doesn't specify, maybe it's expecting both possibilities? Or perhaps just the maximum distance?
+
+Wait, but the problem just says "how far is A from C?" without any additional information, so maybe it's expecting a range? Or perhaps it's assuming that all points are in a straight line with B in between A and C. That would make the distance from A to C equal to 150 km. Alternatively, if C is on the same side as A relative to B, then it's 50 km.
+
+But the problem doesn't specify, so maybe I need to consider both cases. However, often in such problems, unless specified otherwise, it's assumed that the points are colinear with the middle point in between. So, in this case, B is between A and C, making the distance from A to C equal to 100 km + 50 km = 150 km.
+
+But to be thorough, let me check if there's any other way to interpret the problem. If the points are not colinear, then we don't have enough information. Since the problem doesn't mention any angles or other sides, it's probably safe to assume a straight line. So, the distance from A to C is 150 km.
+
+Wait, but another thought: if A is 100 km from B, and B is 50 km from C, is there a possibility that the direction from B to C is opposite to B from A? That would make the distance from A to C 50 km. But without knowing the direction, I can't be certain. Maybe the problem expects both answers? But it says "how far is A from C?" which is singular, so perhaps it's expecting a specific answer. Maybe it's 150 km because that's the maximum possible distance.
+
+Alternatively, maybe the problem is a trick question where the distance is 150 km because that's the only possible answer if they are in a straight line. Hmm, I'm a bit confused now.
+
+Wait, maybe I should think about it as vectors. If A is 100 km from B, and B is 50 km from C, then the vector from A to C is the sum of the vectors from A to B and from B to C. But without knowing the angle between them, I can't calculate the magnitude of the resultant vector. So, unless they are colinear, I can't determine the exact distance.
+
+But again, since the problem doesn't specify, perhaps it's intended to assume they are colinear. So, if they are, then the distance from A to C is either 150 km or 50 km. But since the problem asks for "how far is A from C?", maybe it's expecting the maximum possible distance, which is 150 km.
+
+Alternatively, maybe it's expecting the minimum distance, which is 50 km. Hmm, I'm not sure. Maybe I should look for similar problems or think about how such problems are usually presented. Often, when two distances are given from a common point, and the question is about the distance between the two other points, it's assumed that they are on a straight line with the common point in between. So, in that case, the distance would be 100 + 50 = 150 km.
+
+But wait, another angle: if A is 100 km from B, and B is 50 km from C, then depending on the direction, the distance from A to C can be 150 km or 50 km. Since the problem doesn't specify, maybe both answers are possible. But the problem says "how far is A from C?" which is singular, so maybe it's expecting a specific answer. Maybe the answer is 150 km because that's the direct path if they're in opposite directions.
+
+Alternatively, perhaps it's a trick where the points form a triangle, and without knowing the angle, you can't determine the distance. But since the problem is presented in a straightforward manner, it's likely expecting the assumption of a straight line.
+
+So, to sum up, if A, B, and C are colinear with B between A and C, then the distance from A to C is 150 km. If C is on the same side as A relative to B, then it's 50 km. But since the problem doesn't specify, it's ambiguous. However, often in such problems, the assumption is that the points are colinear with the middle point in between. Therefore, the distance is 150 km.
+
+But wait, another thought: maybe the problem is in three dimensions? Like, A, B, and C form a triangle in space, not necessarily on a straight line. In that case, without more information, we can't determine the distance from A to C. But I don't think the problem is expecting that level of complexity. It's probably a simple one-dimensional problem.
+
+So, going back, I think the intended answer is 150 km, assuming they are colinear with B in between. Therefore, the distance from A to C is 150 km.
+
+**Final Answer**
+The distance from A to C is \boxed{150} kilometers.
+</think>
+
+To determine how far A is from C, we start by noting the given distances: A is 100 km from B, and B is 50 km from C. 
+
+We consider the possibility that A, B, and C are colinear with B between A and C. In this case, the distance from A to C would be the sum of the distances from A to B and from B to C:
+
+\[ \text{Distance from A to C} = 100 \, \text{km} + 50 \, \text{km} = 150 \, \text{km} \]
+
+We also consider the possibility that C is on the same side as A relative to B, which would result in a shorter distance. However, the problem does not specify the direction, and often assumes a straight line with B between A and C in such problems.
+
+Thus, the distance from A to C is:
+
+\[
+\boxed{150}
+\] kilometers.<｜end▁of▁sentence｜>

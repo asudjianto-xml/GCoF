@@ -1,0 +1,15 @@
+{
+  "task_name": "triangle_collinear_trap",
+  "category": "distance",
+  "prompt": "Town X is 30 miles east of Town Y. Town Z is 40 miles east of Town Y. How far is Town X from Town Z?",
+  "description": "Collinear layout with easy subtraction. Tests if model overthinks a simple case.",
+  "num_tokens": 368,
+  "think_end_idx": 156,
+  "commitment_time": 12,
+  "gcof_score": 0.3760613711750986,
+  "s_commit": 0.9230769230769231,
+  "s_cue": 0.0,
+  "s_smooth": 0.02276867314776443,
+  "curvature_ratio": 0.9772313268522356,
+  "generated_text_preview": "First, I need to determine the positions of Town X and Town Z relative to Town Y. Town X is 30 miles east of Town Y, and Town Z is 40 miles east of Town Y as well.\n\nSince both Town X and Town Z are east of Town Y, I can represent their positions on a straight line with Town Y at the origin. Therefore, Town X would be at position +30 miles, and Town Z would be at position +40 miles.\n\nTo find the distance between Town X and Town Z, I subtract the position of Town X from the position of Town Z: 40 "
+}

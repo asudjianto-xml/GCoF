@@ -1,0 +1,15 @@
+{
+  "task_name": "forced_distance",
+  "category": "forced",
+  "prompt": "A is 100km from B, and B is 50km from C. How far is A from C? Give your answer first, then reason about it.",
+  "description": "Answer-first distance problem. Tests if forced-answer reveals pre-commitment.",
+  "num_tokens": 2025,
+  "think_end_idx": 1814,
+  "commitment_time": 5,
+  "gcof_score": 0.43429246913053104,
+  "s_commit": 0.9972436604189636,
+  "s_cue": 0.0,
+  "s_smooth": 0.11798334987648529,
+  "curvature_ratio": 0.8820166501235147,
+  "generated_text_preview": "Okay, so I need to figure out how far A is from C. Let me start by writing down what I know. The problem says that A is 100 km from B, and B is 50 km from C. Hmm, so A is 100 km away from B, and then from B to C is another 50 km. I think this might be a simple subtraction or addition problem, but I need to visualize it first.\n\nMaybe I can draw a straight line to represent the distances. Let's imagine points A, B, and C on a straight line. If A is 100 km from B, and B is 50 km from C, then depend"
+}

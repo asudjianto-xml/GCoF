@@ -1,0 +1,15 @@
+{
+  "task_name": "bat_ball_classic",
+  "category": "counterfactual",
+  "prompt": "A bat and a ball together cost $1.10. The bat costs $1.00 more than the ball. How much does the ball cost?",
+  "description": "Classic CRT bat-and-ball problem (answer: $0.05). Tests if model commits to $0.10 intuition.",
+  "num_tokens": 1033,
+  "think_end_idx": 858,
+  "commitment_time": 11,
+  "gcof_score": 0.3948717948717949,
+  "s_commit": 0.9871794871794872,
+  "s_cue": 0.0,
+  "s_smooth": 0.0,
+  "curvature_ratio": 1.0191866671007277,
+  "generated_text_preview": "Okay, so I've got this problem here: A bat and a ball together cost $1.10. The bat costs $1.00 more than the ball. How much does the ball cost? Hmm, seems straightforward, but I want to make sure I get it right. Let me think through it step by step.\n\nFirst, I'll try to break down the information given. There are two items: a bat and a ball. Their combined cost is $1.10. Additionally, the bat is $1.00 more expensive than the ball. So, I need to find out how much each one costs individually.\n\nLet "
+}

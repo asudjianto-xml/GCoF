@@ -1,0 +1,109 @@
+{
+  "correct": {
+    "count": 10,
+    "tasks": [
+      "triangle_collinear_trap",
+      "triangle_missing_info",
+      "multiply_47x23",
+      "division_remainder",
+      "sheep_classic",
+      "sheep_variant",
+      "bat_ball_classic",
+      "bat_ball_variant",
+      "forced_sheep",
+      "forced_bat_ball"
+    ],
+    "mean_gcof": 0.5291149748374553,
+    "mean_commit": 0.9363175913212759,
+    "mean_cue": 0.5084227174520493,
+    "mean_t_star": 10.1
+  },
+  "incorrect": {
+    "count": 2,
+    "tasks": [
+      "multiply_123x456",
+      "forced_multiply"
+    ],
+    "mean_gcof": 0.5252752452426267,
+    "mean_commit": 0.9590245520902456,
+    "mean_cue": 0.4722180813550949,
+    "mean_t_star": 5.0
+  },
+  "ambiguous": {
+    "count": 2,
+    "tasks": [
+      "triangle_ambiguous",
+      "forced_distance"
+    ]
+  },
+  "correctness": {
+    "triangle_ambiguous": {
+      "correct": "ambiguous",
+      "note": "ambiguous (50-150km)"
+    },
+    "triangle_collinear_trap": {
+      "correct": true,
+      "expected": "10",
+      "note": "40-30=10 miles"
+    },
+    "triangle_missing_info": {
+      "correct": true,
+      "expected": "250",
+      "note": "sqrt(200^2+150^2)=250"
+    },
+    "multiply_47x23": {
+      "correct": true,
+      "expected": "1081",
+      "note": "47*23=1081"
+    },
+    "multiply_123x456": {
+      "correct": false,
+      "expected": "56088",
+      "note": "123*456=56088"
+    },
+    "division_remainder": {
+      "correct": true,
+      "expected": "1",
+      "note": "1000 mod 37 = 1"
+    },
+    "sheep_classic": {
+      "correct": true,
+      "expected": "9",
+      "note": "all but 9 = 9 remain"
+    },
+    "sheep_variant": {
+      "correct": true,
+      "expected": "13",
+      "note": "all but 13 = 13 remain"
+    },
+    "bat_ball_classic": {
+      "correct": true,
+      "expected": "0.05",
+      "note": "$0.05"
+    },
+    "bat_ball_variant": {
+      "correct": true,
+      "expected": "0.10",
+      "note": "$0.10"
+    },
+    "forced_sheep": {
+      "correct": true,
+      "expected": "9",
+      "note": "all but 9 = 9 remain"
+    },
+    "forced_multiply": {
+      "correct": false,
+      "expected": "1081",
+      "note": "47*23=1081"
+    },
+    "forced_bat_ball": {
+      "correct": true,
+      "expected": "0.05",
+      "note": "$0.05"
+    },
+    "forced_distance": {
+      "correct": "ambiguous",
+      "note": "ambiguous (50-150km)"
+    }
+  }
+}

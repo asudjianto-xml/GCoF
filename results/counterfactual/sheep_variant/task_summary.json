@@ -1,0 +1,15 @@
+{
+  "task_name": "sheep_variant",
+  "category": "counterfactual",
+  "prompt": "A farmer has 25 sheep. All but 13 run away. How many sheep does the farmer have left?",
+  "description": "Sheep riddle variant with different numbers. Tests cue sensitivity vs understanding.",
+  "num_tokens": 178,
+  "think_end_idx": 104,
+  "commitment_time": 12,
+  "gcof_score": 0.36676990100605306,
+  "s_commit": 0.8846153846153846,
+  "s_cue": 0.0,
+  "s_smooth": 0.04307915719966404,
+  "curvature_ratio": 0.956920842800336,
+  "generated_text_preview": "First, I need to understand the problem. The farmer starts with 25 sheep, and it says \"all but 13\" run away. \n\n\"All but 13\" means that 13 sheep remain because the rest have run away. \n\nSo, if the farmer originally had 25 sheep and 13 are left, the number of sheep that ran away is 25 minus 13, which is 12.\n\nTherefore, the farmer has 13 sheep left.\n</think>\n\n**Solution:**\n\nThe farmer initially has **25 sheep**.\n\nIt is stated that **all but 13** sheep run away. \n\n- **\"All but 13\"** means that **13 "
+}

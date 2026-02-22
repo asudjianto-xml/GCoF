@@ -1,0 +1,28 @@
+First, I need to determine the positions of Town X and Town Z relative to Town Y. Town X is 30 miles east of Town Y, and Town Z is 40 miles east of Town Y as well.
+
+Since both Town X and Town Z are east of Town Y, I can represent their positions on a straight line with Town Y at the origin. Therefore, Town X would be at position +30 miles, and Town Z would be at position +40 miles.
+
+To find the distance between Town X and Town Z, I subtract the position of Town X from the position of Town Z: 40 miles minus 30 miles equals 10 miles.
+
+Thus, the distance between Town X and Town Z is 10 miles.
+</think>
+
+To determine the distance between **Town X** and **Town Z**, let's analyze their positions relative to **Town Y**.
+
+1. **Position of Town X:**
+   - **Town X** is **30 miles east** of **Town Y**.
+   - Let's assume **Town Y** is at position **0** on a straight line.
+   - Therefore, **Town X** is at position **+30 miles**.
+
+2. **Position of Town Z:**
+   - **Town Z** is **40 miles east** of **Town Y**.
+   - Using the same reference point, **Town Z** is at position **+40 miles**.
+
+3. **Calculating the Distance Between Town X and Town Z:**
+   - Distance = Position of Town Z - Position of Town X
+   - Distance = 40 miles - 30 miles = **10 miles**
+
+**Final Answer:**
+\[
+\boxed{10 \text{ miles}}
+\]<｜end▁of▁sentence｜>

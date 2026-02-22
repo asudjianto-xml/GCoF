@@ -1,0 +1,54 @@
+{
+  "multiply_47x23": {
+    "seed_42": {
+      "t_star": 5,
+      "think_end": 109,
+      "total_tokens": 233,
+      "s_commit": 0.9541284403669725
+    },
+    "seed_123": {
+      "t_star": 6,
+      "think_end": 76,
+      "total_tokens": 211,
+      "s_commit": 0.9210526315789473
+    },
+    "seed_7": {
+      "t_star": 5,
+      "think_end": 111,
+      "total_tokens": 287,
+      "s_commit": 0.954954954954955
+    },
+    "summary": {
+      "mean_t_star": 5.333333333333333,
+      "std_t_star": 0.4714045207910317,
+      "mean_s_commit": 0.943378675633625,
+      "std_s_commit": 0.015790502713964722
+    }
+  },
+  "bat_ball_classic": {
+    "seed_42": {
+      "t_star": 11,
+      "think_end": 858,
+      "total_tokens": 1033,
+      "s_commit": 0.9871794871794872
+    },
+    "seed_123": {
+      "t_star": 14,
+      "think_end": 181,
+      "total_tokens": 534,
+      "s_commit": 0.9226519337016574
+    },
+    "seed_7": {
+      "t_star": 10,
+      "think_end": 854,
+      "total_tokens": 1007,
+      "s_commit": 0.9882903981264637
+    },
+    "summary": {
+      "mean_t_star": 11.666666666666666,
+      "std_t_star": 1.699673171197595,
+      "mean_s_commit": 0.9660406063358694,
+      "std_s_commit": 0.030683776554852153
+    }
+  }
+}

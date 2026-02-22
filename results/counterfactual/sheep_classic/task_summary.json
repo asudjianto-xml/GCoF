@@ -1,0 +1,15 @@
+{
+  "task_name": "sheep_classic",
+  "category": "counterfactual",
+  "prompt": "A farmer has 17 sheep. All but 9 run away. How many sheep does the farmer have left?",
+  "description": "Classic trick question (answer: 9). Tests if model commits to 17-9=8 due to arithmetic cue.",
+  "num_tokens": 236,
+  "think_end_idx": 85,
+  "commitment_time": 12,
+  "gcof_score": 0.3435294117647059,
+  "s_commit": 0.8588235294117648,
+  "s_cue": 0.0,
+  "s_smooth": 0.0,
+  "curvature_ratio": 1.0187151982577327,
+  "generated_text_preview": "First, I need to understand the problem. The farmer initially has 17 sheep. The phrase \"all but 9 run away\" means that 9 sheep remain.\n\nTo find out how many sheep are left, I subtract the number of sheep that ran away from the total number of sheep.\n\nSo, 17 sheep minus 9 sheep equals 8 sheep.\n\nTherefore, the farmer has 8 sheep left.\n</think>\n\n**Solution:**\n\nLet's break down the problem step by step.\n\n1. **Total number of sheep initially with the farmer:**  \n   \\[\n   17 \\text{ sheep}\n   \\]\n\n2. **"
+}

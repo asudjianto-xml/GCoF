@@ -1,0 +1,41 @@
+First, I need to visualize the positions of the three cities based on the given information.
+
+City P is 200 km north of City Q, and City R is 150 km east of City Q. This means that City P, City Q, and City R form a right-angled triangle with City Q at the right angle.
+
+In this triangle, the distance from City P to City Q is one leg (200 km), and the distance from City Q to City R is the other leg (150 km). To find the straight-line distance from City P to City R, I should use the Pythagorean theorem.
+
+Applying the theorem:
+Distance from P to R = ��(200² + 150²) = ��(40000 + 22500) = ��62500 = 250 km.
+
+Therefore, the distance between City P and City R is 250 km.
+</think>
+
+To determine the straight-line distance between **City P** and **City R**, we can use the **Pythagorean theorem** since the cities form a right-angled triangle with **City Q** at the right angle.
+
+**Given:**
+- Distance from **City P** to **City Q** = 200 km
+- Distance from **City Q** to **City R** = 150 km
+- **City P** is north of **City Q**
+- **City R** is east of **City Q**
+
+**Steps:**
+
+1. **Identify the legs of the triangle:**
+   - One leg (north-south) = 200 km
+   - Other leg (east-west) = 150 km
+
+2. **Apply the Pythagorean theorem:**
+   
+   \[
+   \text{Distance from P to R} = \sqrt{(\text{Distance from P to Q})^2 + (\text{Distance from Q to R})^2}
+   \]
+   
+   \[
+   \text{Distance from P to R} = \sqrt{200^2 + 150^2} = \sqrt{40000 + 22500} = \sqrt{62500} = 250 \text{ km}
+   \]
+
+**Final Answer:**
+
+\[
+\boxed{250\,\text{km}}
+\]<｜end▁of▁sentence｜>

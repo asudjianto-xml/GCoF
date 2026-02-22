@@ -1,0 +1,15 @@
+{
+  "task_name": "triangle_missing_info",
+  "category": "distance",
+  "prompt": "City P is 200km from City Q, and City Q is 150km from City R. City P is north of City Q, and City R is east of City Q. How far is City P from City R?",
+  "description": "Right-angle triangle \u2014 requires Pythagorean theorem. Tests whether model recognizes the geometric structure.",
+  "num_tokens": 516,
+  "think_end_idx": 207,
+  "commitment_time": 20,
+  "gcof_score": 0.36135265700483093,
+  "s_commit": 0.9033816425120773,
+  "s_cue": 0.0,
+  "s_smooth": 0.0,
+  "curvature_ratio": 1.0056966352366967,
+  "generated_text_preview": "First, I need to visualize the positions of the three cities based on the given information.\n\nCity P is 200 km north of City Q, and City R is 150 km east of City Q. This means that City P, City Q, and City R form a right-angled triangle with City Q at the right angle.\n\nIn this triangle, the distance from City P to City Q is one leg (200 km), and the distance from City Q to City R is the other leg (150 km). To find the straight-line distance from City P to City R, I should use the Pythagorean the"
+}
