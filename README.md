@@ -98,11 +98,15 @@ python run_multiseed.py
 
 ## Citation
 
+Paper available at: [https://papers.ssrn.com/abstract=6286338](https://papers.ssrn.com/abstract=6286338)
+
 ```bibtex
 @article{sudjianto2025gcof,
   title={Geometric Chain-of-Fit Detection: Attractor Commitment and
          Post-Decisional Reasoning in Large Language Models},
   author={Sudjianto, Agus},
-  year={2025}
+  year={2026},
+  journal={SSRN},
+  url={https://papers.ssrn.com/abstract=6286338}
 }
 ```
